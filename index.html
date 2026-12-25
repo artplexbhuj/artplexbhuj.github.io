@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-	<meta name="generator" content="Hugo 0.93.3" />
   <meta charset="utf-8">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <title>Artplex Gallery Bhuj</title>
@@ -27,6 +26,7 @@
 
   
 
+	<meta name="generator" content="Hugo 0.169.0">
 </head>
 
 <body class='page page-home'>
@@ -68,10 +68,10 @@
     <div class='header header-absolute'>
   <div class="container">
     <div class="logo">
-      <a href="/"><img alt="Figurit Homepage" src="/images/logo.jpg" /></a>
+      <a href="/"><img alt="Artplex Gallery Bhuj" src="/images/logo.jpg" /></a>
     </div>
     <div class="logo-mobile">
-      <a href="/"><img alt="Figurit Homepage" src="/images/logo-mobile.jpg" /></a>
+      <a href="/"><img alt="Artplex Gallery Bhuj" src="/images/logo-mobile.jpg" /></a>
     </div>
     <div id="main-menu" class="main-menu">
   <ul>
@@ -117,7 +117,7 @@
     
 
 
-<div class="hero-image hero-image-fullscreen" style="background-image: url('/images/hero_banner.jpg');">
+<div class="hero-image hero-image-fullscreen" style="background-image: url('/images/hero_banner.webp');">
     <div class="container ">
       <div class="hero-text">
         <span class="hero-section"></span>
@@ -146,7 +146,7 @@
   <div class="container-fluid">
     <div class="row">
     <div class="col-12 col-md-12">
-    <img style='width: 100%; object-fit: contain' src=/images/picture-frames.jpg alt="Gallery image">
+    <img style='width: 100%; object-fit: contain' src=/images/picture-frames.webp alt="Gallery image" loading="lazy">
   </div>
 </div>
   </div>
@@ -154,7 +154,7 @@
 
 
 
-<div id="home" class="strip bg-cover bg-position-top bg-overlay" style="background-image: url('/images/work-main.jpg');">
+<div id="home" class="strip bg-cover bg-position-top bg-overlay" style="background-image: url('/images/work-main.webp');">
   <div class="container pt-17 pb-17">
     <div class="row">
       <div class="col-12 col-md-6 offset-md-6">
@@ -198,7 +198,7 @@
           <ul class="footer-menu">
             <li><a href="/">Home</a></li>
             <li><a href="/contact">Contact</a></li>
-            <li class="copyright">© 2022 Artplex Gallery Bhuj</li>
+            <li class="copyright">© 2026 Artplex Gallery Bhuj</li>
           </ul>
         </div>
       </div>
@@ -238,6 +238,24 @@
   
   <script type="text/javascript" src="/js/scripts.min.8504133605a277da18f0d58cfd2e90d154962f4a961543a6e2f0a459a2d05462.js"></script>
   
+
+  <script>
+(function () {
+  var posts = document.querySelectorAll('.instagram-media');
+  if (!posts.length) return;
+  function load() {
+    var s = document.createElement('script');
+    s.src = 'https://www.instagram.com/embed.js';
+    s.async = true;
+    document.body.appendChild(s);
+  }
+  if (!('IntersectionObserver' in window)) return load();
+  var observer = new IntersectionObserver(function (entries) {
+    if (entries.some(function (e) { return e.isIntersecting; })) { observer.disconnect(); load(); }
+  }, { rootMargin: '600px' });
+  posts.forEach(function (p) { observer.observe(p); });
+})();
+</script>
 
   
   
